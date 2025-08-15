@@ -1,0 +1,42 @@
+1. O que é n8n e qual o seu poder
+
+    Criar automações
+    Criar agentes
+    Eliminar processos manuais
+    No code
+
+
+2. Automações x Agentes de IA
+
+    Agentes de IA
+        Usa um modelo de linguagem
+        Ideal para fluxos amarrados
+        Decisões baseadas no contexto da menssagem
+        Exemplo:
+            Responder duvidas de clientes Whatsapp
+            Agendar reunioes de forma automatica
+
+    Automações
+        fluxo de tarefas encadeadas, com logicas definidas
+        não interpreta contexto
+        ideal para tarefas repetitivas
+        Exemplo: 
+            Enviar email apartir de gatilho
+            atualizar BD apos atualização de formularios
+
+
+3. Integrações, templates e preços
+
+    1121 Integrações
+    4665 Fluxos
+
+
+4. Criando conta no n8n
+
+    Criando conta
+
+
+5. Interface e configurações
+
+    Explicação do painel
+
